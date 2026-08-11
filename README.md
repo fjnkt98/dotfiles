@@ -17,5 +17,4 @@ ln -s $(pwd)/nvim ~/.config/nvim
 
 ```sh
 ln -s $(pwd)/starship/starship.toml ~/.config/starship.toml
-
 ```
