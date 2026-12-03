@@ -72,7 +72,8 @@ format = 'via [$symbol]($style)'
 format = 'via [$symbol]($style)'
 
 [nodejs]
-format = 'via [$symbol]($style)'
+#format = 'via [$symbol]($style)'
+format = '($style)'
 
 [ocaml]
 format = 'via [$symbol(\($switch_indicator$switch_name\) )]($style)'
